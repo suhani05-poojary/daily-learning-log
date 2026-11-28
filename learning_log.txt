@@ -4156,3 +4156,20 @@ Plan for Tomorrow:
 - Continue learning bit manipulation.
 - Organize the GitHub repository by topic.
 ______________________________________________________________________________
+Date: 2026-11-28
+
+Work Done:
+- Practised LeetCode 190 - Reverse Bits.
+- Implemented a solution using bit manipulation.
+- Prepared the solution for GitHub upload.
+
+Learning Outcome:
+- Understood how to reverse the bits of a 32-bit integer.
+- Learned about bitwise AND, OR, left shift and right shift operators.
+- Improved understanding of binary number operations.
+
+Plan for Tomorrow:
+- Practise another LeetCode problem.
+- Continue learning bit manipulation.
+- Maintain the GitHub repository.
+______________________________________________________________________________
