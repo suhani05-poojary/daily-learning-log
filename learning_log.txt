@@ -4173,3 +4173,20 @@ Plan for Tomorrow:
 - Continue learning bit manipulation.
 - Maintain the GitHub repository.
 ______________________________________________________________________________
+Date: 2026-11-29
+
+Work Done:
+- Practised LeetCode 461 - Hamming Distance.
+- Implemented a solution using bit manipulation.
+- Prepared the solution for GitHub upload.
+
+Learning Outcome:
+- Understood the concept of Hamming distance.
+- Learned how to use the XOR operator to compare binary numbers.
+- Improved understanding of bitwise operations.
+
+Plan for Tomorrow:
+- Practise another LeetCode problem.
+- Continue learning bit manipulation.
+- Maintain the GitHub repository.
+______________________________________________________________________________
