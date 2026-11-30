@@ -4190,3 +4190,19 @@ Plan for Tomorrow:
 - Continue learning bit manipulation.
 - Maintain the GitHub repository.
 ______________________________________________________________________________
+Date: 2026-11-30
+
+Work Done:
+- Could not practise LeetCode today due to preparation for the semester-end examination.
+- Prepared for the Introduction to Data Science examination scheduled for tomorrow.
+- Focused on revising important topics, concepts and questions.
+
+Learning Outcome:
+- Revised important Introduction to Data Science concepts.
+- Improved understanding of the topics covered for the examination.
+
+Plan for Tomorrow:
+- Attend the Introduction to Data Science semester-end examination.
+- Resume LeetCode practice after the examination.
+- Continue updating the GitHub repository.
+______________________________________________________________________________
