@@ -4350,3 +4350,19 @@ Plan for Tomorrow:
 - Strengthen Python and DSA concepts.
 - Maintain consistency in GitHub updates.
 ______________________________________________________________________________
+Date: 2026-12-12
+
+Work Done:
+- Practised LeetCode 219 - Contains Duplicate II.
+- Studied dictionary-based element tracking.
+- Revised array traversal and index differences.
+
+Learning Outcome:
+- Understood how to use dictionaries to store element indices.
+- Learned how to identify duplicate elements within a given index distance.
+
+Plan for Tomorrow:
+- Continue practising LeetCode problems.
+- Improve problem-solving skills in Python.
+- Update the GitHub repository.
+______________________________________________________________________________
