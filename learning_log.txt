@@ -4366,3 +4366,19 @@ Plan for Tomorrow:
 - Improve problem-solving skills in Python.
 - Update the GitHub repository.
 ______________________________________________________________________________
+Date: 2026-12-14
+
+Work Done:
+- Practised LeetCode 205 - Isomorphic Strings.
+- Studied character mapping using dictionaries.
+- Revised string traversal and dictionary operations.
+
+Learning Outcome:
+- Understood how to maintain one-to-one character mappings.
+- Learned how to identify inconsistent character mappings.
+
+Plan for Tomorrow:
+- Continue daily LeetCode practice.
+- Strengthen Python string and dictionary concepts.
+- Update the GitHub repository.
+______________________________________________________________________________
