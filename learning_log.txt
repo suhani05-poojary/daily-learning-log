@@ -4398,3 +4398,19 @@ Plan for Tomorrow:
 - Practise more two-pointer problems.
 - Update the GitHub repository.
 ______________________________________________________________________________
+Date: 2026-12-16
+
+Work Done:
+- Practised LeetCode 209 - Minimum Size Subarray Sum.
+- Studied the sliding window technique.
+- Revised array traversal and subarray calculations.
+
+Learning Outcome:
+- Understood how to expand and shrink a sliding window.
+- Learned how to find the minimum length of a valid subarray.
+
+Plan for Tomorrow:
+- Continue daily LeetCode practice.
+- Practise more sliding window problems.
+- Update the GitHub repository.
+______________________________________________________________________________
