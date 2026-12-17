@@ -4414,3 +4414,19 @@ Plan for Tomorrow:
 - Practise more sliding window problems.
 - Update the GitHub repository.
 ______________________________________________________________________________
+Date: 2026-12-17
+
+Work Done:
+- Practised LeetCode 557 - Reverse Words in a String III.
+- Learned string splitting and joining operations.
+- Practised reversing individual words using slicing.
+
+Learning Outcome:
+- Understood how to reverse each word without changing word order.
+- Learned the use of split(), join() and string slicing.
+
+Plan for Tomorrow:
+- Continue daily LeetCode practice.
+- Practise more string-based problems.
+- Update the GitHub repository.
+______________________________________________________________________________
