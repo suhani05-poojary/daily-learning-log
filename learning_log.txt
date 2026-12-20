@@ -4459,3 +4459,19 @@ Plan for Tomorrow:
 - Resume LeetCode practice.
 - Continue improving Python and DSA concepts.
 ______________________________________________________________________________
+Date: 2026-12-20
+
+Work Done:
+- Practised LeetCode 367 - Valid Perfect Square.
+- Revised the Binary Search technique.
+- Practised finding a perfect square without using built-in functions.
+
+Learning Outcome:
+- Understood how Binary Search can be applied to mathematical problems.
+- Learned how to reduce the search range based on square comparisons.
+
+Plan for Tomorrow:
+- Continue daily LeetCode practice.
+- Strengthen Binary Search concepts.
+- Update the GitHub repository.
+______________________________________________________________________________
