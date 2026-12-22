@@ -4475,3 +4475,19 @@ Plan for Tomorrow:
 - Strengthen Binary Search concepts.
 - Update the GitHub repository.
 ______________________________________________________________________________
+Date: 2026-12-22
+
+Work Done:
+- Practised LeetCode 744 - Find Smallest Letter Greater Than Target.
+- Revised the Binary Search technique.
+- Practised searching for the smallest element greater than a target.
+
+Learning Outcome:
+- Understood how Binary Search works with sorted character arrays.
+- Learned how to handle cases where the target is greater than or equal to all array elements.
+
+Plan for Tomorrow:
+- Continue daily LeetCode practice.
+- Practise more Binary Search problems.
+- Update the GitHub repository.
+______________________________________________________________________________
