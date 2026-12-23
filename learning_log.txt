@@ -4491,3 +4491,20 @@ Plan for Tomorrow:
 - Practise more Binary Search problems.
 - Update the GitHub repository.
 ______________________________________________________________________________
+Date: 2026-12-23
+
+Work Done:
+- Practised LeetCode 852 - Peak Index in a Mountain Array.
+- Studied how binary search can identify the peak element in a mountain array.
+- Understood how to adjust the left and right pointers based on the middle element.
+
+Learning Outcome:
+- Improved understanding of binary search.
+- Learned how to identify the increasing and decreasing sides of a mountain array.
+- Understood the O(log n) time complexity.
+
+Plan for Tomorrow:
+- Practise a new LeetCode problem.
+- Continue improving problem-solving skills.
+- Maintain consistency in DSA practice.
+______________________________________________________________________________
