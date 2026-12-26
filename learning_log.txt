@@ -4523,3 +4523,21 @@ Plan for Tomorrow:
 - Continue learning and improving problem-solving skills.
 - Maintain consistency in DSA practice.
 ______________________________________________________________________________
+Date: 2026-12-26
+
+Work Done:
+- Practised LeetCode 832 - Flipping an Image.
+- Learned how to reverse the elements of a row.
+- Understood how to invert binary values using 1 - row[i].
+- Practised working with 2D arrays.
+
+Learning Outcome:
+- Improved understanding of 2D arrays.
+- Learned horizontal flipping and binary inversion.
+- Understood how to modify matrix elements using loops.
+
+Plan for Tomorrow:
+- Practise a new LeetCode problem.
+- Continue improving Python programming skills.
+- Strengthen problem-solving techniques.
+______________________________________________________________________________
