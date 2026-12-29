@@ -4556,3 +4556,21 @@ Plan for Tomorrow:
 - Continue improving Python programming skills.
 - Work on maintaining consistency in DSA learning.
 ______________________________________________________________________________
+Date: 2026-12-29
+
+Work Done:
+- Practised LeetCode 905 - Sort Array By Parity.
+- Learned the Two Pointers technique.
+- Studied how to separate even and odd numbers using conditional statements.
+- Practised swapping array elements.
+
+Learning Outcome:
+- Improved understanding of the Two Pointers technique.
+- Learned how to check even and odd numbers using the modulo operator.
+- Understood how to rearrange an array efficiently.
+
+Plan for Tomorrow:
+- Practise a new LeetCode problem.
+- Continue learning DSA concepts.
+- Improve Python problem-solving skills.
+______________________________________________________________________________
