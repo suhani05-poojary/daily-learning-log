@@ -4574,3 +4574,21 @@ Plan for Tomorrow:
 - Continue learning DSA concepts.
 - Improve Python problem-solving skills.
 ______________________________________________________________________________
+Date: 2026-12-30
+
+Work Done:
+- Practised LeetCode 387 - First Unique Character in a String.
+- Learned how to count character occurrences using a dictionary.
+- Practised accessing dictionary values and checking character frequency.
+- Learned how to find the first non-repeating character.
+
+Learning Outcome:
+- Improved understanding of strings and dictionaries.
+- Learned how to use the get() method in Python.
+- Understood how frequency counting helps solve string problems efficiently.
+
+Plan for Tomorrow:
+- Practise a new LeetCode problem.
+- Continue learning DSA concepts.
+- Improve Python coding and problem-solving skills.
+______________________________________________________________________________
