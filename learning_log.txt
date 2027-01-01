@@ -4592,3 +4592,15 @@ Plan for Tomorrow:
 - Continue learning DSA concepts.
 - Improve Python coding and problem-solving skills.
 ______________________________________________________________________________
+Date: 2027-01-01
+
+Work Done:
+- Unable to practise LeetCode due to family commitments.
+
+Learning Outcome:
+- No DSA progress today.
+
+Plan for Tomorrow:
+- Resume LeetCode practice.
+- Continue solving DSA problems.
+______________________________________________________________________________
