@@ -4604,3 +4604,20 @@ Plan for Tomorrow:
 - Resume LeetCode practice.
 - Continue solving DSA problems.
 ______________________________________________________________________________
+Date: 2027-01-02
+
+Work Done:
+- Practised LeetCode 520 - Detect Capital.
+- Learned Python string methods such as isupper() and islower().
+- Practised checking uppercase and lowercase character patterns.
+
+Learning Outcome:
+- Improved understanding of string manipulation.
+- Learned to use built-in string methods.
+- Improved logical thinking using conditional statements.
+
+Plan for Tomorrow:
+- Practise a new LeetCode problem.
+- Continue learning DSA concepts.
+- Improve Python problem-solving skills.
+______________________________________________________________________________
